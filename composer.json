@@ -1,0 +1,47 @@
+{
+  "name": "connectionsbv/yii2-sentry",
+  "version": "0.0.1",
+  "description": "Yii2 logger for Sentry",
+  "keywords": [
+    "sentry",
+    "yii2"
+  ],
+  "type": "yii2-extension",
+  "license": "MIT",
+  "require": {
+    "php": ">=8.0",
+    "yiisoft/yii2": "^2.0",
+    "sentry/sdk": "^4.0"
+  },
+  "require-dev": {
+    "codeception/codeception": "*",
+    "codeception/module-yii2": "*",
+    "codeception/module-asserts": "*"
+  },
+  "autoload": {
+    "psr-4": {
+      "connectionsbv\\sentry\\": "src"
+    }
+  },
+  "extra": {
+    "asset-vcs-driver-options": {
+      "github-no-api": true
+    },
+    "asset-pattern-skip-version": "(-build|-patch)"
+  },
+  "repositories": [
+    {
+      "type": "composer",
+      "url": "https://asset-packagist.org"
+    }
+  ],
+  "scripts": {
+    "test": "codecept run",
+    "e2e": "php tests/sentry-fill"
+  },
+  "config": {
+    "allow-plugins": {
+      "yiisoft/yii2-composer": true
+    }
+  }
+}
